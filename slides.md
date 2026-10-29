@@ -26,7 +26,7 @@ analyse d'une scène de crime
 ---
 layout: scene-shot
 image: /photos/intro-email.jpg
-place: Boîte de réception
+place: E-mail urgent
 time: 08/09/2025
 credit: 'Photo : Mohammad Rahmani / Unsplash'
 focus: 40% 30%
@@ -101,6 +101,36 @@ layout: scene-shot
 image: /photos/intro-rapport.jpg
 credit: 'Capture : Wiz Research'
 focus: 55% 70%
+transition: fade
+---
+
+---
+layout: scene-shot
+image: /photos/intro-shai-hulud.jpg
+place: Shai-Hulud
+time: 16/09/2025
+credit: 'Capture : Wiz Research'
+focus: 50% 25%
+transition: fade
+---
+
+---
+layout: scene-shot
+image: /photos/intro-shai-hulud-2.jpg
+place: Shai-Hulud 2.0
+time: 24/11/2025
+credit: 'Capture : Wiz Research'
+focus: 50% 25%
+transition: fade
+---
+
+---
+layout: scene-shot
+image: /photos/intro-axios.jpg
+place: axios
+time: 31/03/2026
+credit: 'Capture : The Stack'
+focus: 50% 25%
 transition: fade
 ---
 
