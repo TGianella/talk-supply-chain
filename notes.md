@@ -1,0 +1,8 @@
+- Pratiquer l'intro
+- Manque d'un schema/phase pour illustrer la charge dans le code
+- Illustration d'un arbre de dépendance avec des dépendances transitives (slide 13)
+- Alléger les slides avec beaucoup de graphiques (slide 14)
+- Slide 17 -> passer plus vite (présenter chaque graphique rapidement) + supprimer le graphique paquets d'outillage (remplacer par un meme?)
+- Accélerer event-stream (4:20)
+- Ne pas re-présenter Chalk + mettre le mail dans l'intro.
+- Présenter ce qu'est nx
