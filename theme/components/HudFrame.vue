@@ -15,6 +15,12 @@ const { $slidev, $page, $nav } = useSlideContext()
 
 const pad = (n: number) => String(n).padStart(2, '0')
 
+// The counter leaves out the scene-shot slides (photos of the opening sequence): it numbers only the
+// other slides, and its total counts only them.
+const counted = (i: number) => $nav.value.slides[i]?.meta.slide.frontmatter?.layout !== 'scene-shot'
+const page = computed(() => Array.from({ length: $page.value }, (_, i) => i).filter(counted).length)
+const total = computed(() => $nav.value.slides.filter((_, i) => counted(i)).length)
+
 const part = computed(() => {
   if (props.noPart)
     return undefined
@@ -52,7 +58,7 @@ const gridPath = [
   </svg>
   <div class="hud-statusbar">
     <span>{{ left }}</span>
-    <span>{{ pad($page) }} / {{ pad($nav.total) }}</span>
+    <span>{{ pad(page) }} / {{ pad(total) }}</span>
   </div>
   <slot />
 </template>

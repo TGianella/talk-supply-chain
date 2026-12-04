@@ -480,7 +480,10 @@ watch([state, zoomed, extended, focused], ([s, z, e, f]) => memory.set(key, { st
   flex: none;
   margin: auto calc(-1 * var(--hud-gutter));
   overflow-x: clip;
+  /* the mask fades the sides only: no-clip, so that it doesn't cut what overflows above and below the box
+     (the highlight frame of a label in the outermost lane) */
   mask-image: linear-gradient(to right, transparent, #000 80px, #000 calc(100% - 80px), transparent);
+  mask-clip: no-clip;
   transition: --z 1.8s cubic-bezier(0.65, 0, 0.35, 1), --e 1.8s cubic-bezier(0.65, 0, 0.35, 1);
 }
 
